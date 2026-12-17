@@ -16,7 +16,8 @@
   ---
 
 <p>
-  Hola, soy <strong>Luis Angel</strong><br /><br />
+  Hola, soy <strong>Luis Angel</strong> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
+<br /><br />
   Desarrollador orientado al backend con experiencia en el ecosistema Java y Spring Boot, diseño e integración de APIs REST y gestión de bases de datos SQL. Me apasiona aprender sobre nuevas herramientas y estoy siempre abierto a incorporar cualquier tecnología que el proyecto requiera, respaldado por una gran capacidad de aprendizaje autónomo y una excelente actitud de colaboración.<br />
 </p>
 
